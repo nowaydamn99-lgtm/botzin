@@ -1,0 +1,19 @@
+bot_igreja/
+├── bot_telegram.py
+├── web_painel.py
+├── database.py
+├── config.py
+├── requirements.txt
+├── Procfile
+├── .env
+├── static/
+│ ├── css/style.css
+│ └── js/script.js
+└── templates/
+├── login.html
+├── dashboard.html
+├── mensagens.html
+├── grupos.html
+├── agendamento.html
+├── logs.html
+└── config.html
